@@ -1,10 +1,10 @@
 # Querying Data & Transactions with Amazon DynamoDB
 
-![AWS](https://shields.io)
-![AWS CloudShell](https://shields.io)
-![Database](https://shields.io)
+**`Amazon DynamoDB`** • **`AWS CloudShell`** • **`AWS CLI`** • **`NoSQL`**
 
 A hands-on cloud database project demonstrating how to create, populate, query, and execute multi-table ACID transactions in **Amazon DynamoDB** using both the **AWS Management Console** and **AWS CloudShell (AWS CLI)**.
+
+> **Read the Full Step-by-Step Guide:** **[WALKTHROUGH.md](./WALKTHROUGH.md)** (includes every CLI command, console output, and screenshot).
 
 ---
 
@@ -17,7 +17,7 @@ A hands-on cloud database project demonstrating how to create, populate, query, 
 ## Project Objectives
 
 - **IAM Security Best Practices:** Authenticate into AWS using a least-privilege IAM user instead of the root account.
-- **Table Provisioning via CLI:** Create four relational-style NoSQL tables (`ContentCatalog`, `Forum`, `Post`, and `Comment`) with Partition and Sort keys.
+- **Table Provisioning via CLI:** Create four NoSQL tables (`ContentCatalog`, `Forum`, `Post`, and `Comment`) with Partition and Sort keys.
 - **Batch Data Ingestion:** Download sample JSON datasets and load them into DynamoDB using `batch-write-item`.
 - **Console & CLI Querying:** Query data using Partition Keys, Sort Keys, Filter Expressions, Projection Expressions, and Strongly Consistent Reads.
 - **Multi-Table Transactions:** Use `transact-write-items` to atomically insert a comment into the `Comment` table while incrementing the comment counter in the `Forum` table.
@@ -58,4 +58,4 @@ DB Project 2/
 
 ## Full Step-by-Step Guide
 
-For the complete walkthrough—including every terminal command, output verification, troubleshooting notes, and console screenshots—check out **[WALKTHROUGH.md](./WALKTHROUGH.md)**.
+Ready to build it yourself? Follow **[WALKTHROUGH.md](./WALKTHROUGH.md)** for the complete walkthrough with all commands and screenshots.
